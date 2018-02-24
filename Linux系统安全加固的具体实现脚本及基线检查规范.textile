@@ -382,4 +382,5 @@ fi
 echo "demo:禁止除了db2inst1的用户su到root"
 usermod -G wheel db2inst1
 sed -i '/pam_wheel.so use_uid/s/^#//g' /etc/pam.d/su
-echo "SU_WHEEL_ONLY yes">>/etc/login.defs
+echo "SU_WHEEL_ONLY yes">>/etc/login.defs----
+
